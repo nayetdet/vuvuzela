@@ -1,0 +1,154 @@
+{
+  "success": true,
+  "message": "response retrieved successfully",
+  "data": {
+    "posts": [
+      {
+        "urn": "7360858175786340352",
+        "full_urn": "urn:li:activity:7360858175786340352",
+        "posted_at": {
+          "date": "2025-08-11 19:22:27",
+          "relative": "2 weeks ago • Visible to anyone on or off LinkedIn",
+          "timestamp": 1754965347239
+        },
+        "text": "💡 Você sabe o que é um DTO?\n\nSe você trabalha com desenvolvimento backend (ou quer entrar na área), provavelmente já se deparou com esse termo. Mas será que você realmente entende para que serve um Data Transfer Object e por que ele é tão importante na arquitetura de uma aplicação?\n\nhttps://lnkd.in/e6M52_53\n\n🎥 No meu novo vídeo, explico de forma simples, com exemplos práticos, o que é DTO, quando usar e os benefícios dessa abordagem. Ideal para quem quer escrever código mais organizado, seguro e fácil de manter.\n\n\n📌 Confira o vídeo e entenda como usar DTOs para transformar a comunicação entre camadas da sua aplicação.\n #SpringBoot #Java #Backend #DTO #CleanCode #BoasPráticas",
+        "url": "https://www.linkedin.com/posts/isaacduartec_dtos-na-pr%C3%A1tica-o-que-%C3%A9-quando-usar-activity-7360858175786340352-2THa?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAF482yQBQ-Z-91wuGIwTNW-7TSOwgmZjXjc",
+        "post_type": "regular",
+        "author": {
+          "first_name": "Isaac",
+          "last_name": "Duarte",
+          "headline": "Desenvolvedor Back-End | C#/.NET | MySQL | Java | Spring Boot",
+          "username": "isaacduartec",
+          "profile_url": "https://www.linkedin.com/in/isaacduartec?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAFRoT5IBC1kONChk5IN6uaRO13u-ZimJ-TU",
+          "profile_picture": "https://media.licdn.com/dms/image/v2/D4E03AQEI2qGJ8v9paQ/profile-displayphoto-shrink_800_800/B4EZcZFddNHIAg-/0/1748472551660?e=1759363200&v=beta&t=Dg5d14oXyAI0Z8DHZwDhDoN8rz2-2c3H8-3VZfj0I54"
+        },
+        "stats": {
+          "total_reactions": 19,
+          "like": 12,
+          "support": 0,
+          "love": 3,
+          "insight": 0,
+          "celebrate": 4,
+          "funny": 0,
+          "comments": 9,
+          "reposts": 1
+        },
+        "media": {
+          "type": "image",
+          "url": "https://media.licdn.com/dms/image/sync/v2/D4E27AQHmsrLh_wMAaA/articleshare-shrink_1280_800/B4EZicFEk1GoAQ-/0/1754965233097?e=1757257200&v=beta&t=r822x7xw3Y6d-g8vkZWyDcYI86fuWd_TcwpHWzksHMc"
+        },
+        "article": {
+          "url": "https://www.youtube.com/watch?v=uDql_VDPSXE&t=3s",
+          "title": "🚀 DTOs na Prática: O que é, Quando Usar e Por que é ESSENCIAL nas APIs",
+          "subtitle": "youtube.com",
+          "thumbnail": "https://media.licdn.com/dms/image/sync/v2/D4E27AQHmsrLh_wMAaA/articleshare-shrink_1280_800/B4EZicFEk1GoAQ-/0/1754965233097?e=1757257200&v=beta&t=r822x7xw3Y6d-g8vkZWyDcYI86fuWd_TcwpHWzksHMc"
+        }
+      },
+      {
+        "urn": "7335822193257328640",
+        "full_urn": "urn:li:ugcPost:7335822192552677376",
+        "posted_at": {
+          "date": "2025-06-03 17:18:23",
+          "relative": "2 months ago • Visible to anyone on or off LinkedIn",
+          "timestamp": 1748996303858
+        },
+        "text": "Gostaria de compartilhar que estou começando em um novo cargo de Desenvolvedor full stack na CCLi Consultoria Linguística.",
+        "url": "https://www.linkedin.com/posts/isaacduartec_gostaria-de-compartilhar-que-estou-come%C3%A7ando-activity-7335822193257328640-H5hZ?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAF482yQBQ-Z-91wuGIwTNW-7TSOwgmZjXjc",
+        "post_type": "regular",
+        "author": {
+          "first_name": "Isaac",
+          "last_name": "Duarte",
+          "headline": "Desenvolvedor Back-End | C#/.NET | MySQL | Java | Spring Boot",
+          "username": "isaacduartec",
+          "profile_url": "https://www.linkedin.com/in/isaacduartec?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAFRoT5IBC1kONChk5IN6uaRO13u-ZimJ-TU",
+          "profile_picture": "https://media.licdn.com/dms/image/v2/D4E03AQEI2qGJ8v9paQ/profile-displayphoto-shrink_800_800/B4EZcZFddNHIAg-/0/1748472551660?e=1759363200&v=beta&t=Dg5d14oXyAI0Z8DHZwDhDoN8rz2-2c3H8-3VZfj0I54"
+        },
+        "stats": {
+          "total_reactions": 32,
+          "like": 20,
+          "support": 0,
+          "love": 2,
+          "insight": 0,
+          "celebrate": 10,
+          "funny": 0,
+          "comments": 20,
+          "reposts": 0
+        }
+      },
+      {
+        "urn": "7292668881511276544",
+        "full_urn": "urn:li:ugcPost:7292668880764715009",
+        "posted_at": {
+          "date": "2025-02-04 14:22:32",
+          "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+          "timestamp": 1738707752588
+        },
+        "text": "Gostaria de compartilhar que estou começando em um novo cargo de Bolsista na Núcleo de Desenvolvimento de Softwares - NDS.",
+        "url": "https://www.linkedin.com/posts/isaacduartec_gostaria-de-compartilhar-que-estou-come%C3%A7ando-activity-7292668881511276544-nWfe?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAF482yQBQ-Z-91wuGIwTNW-7TSOwgmZjXjc",
+        "post_type": "regular",
+        "author": {
+          "first_name": "Isaac",
+          "last_name": "Duarte",
+          "headline": "Desenvolvedor Back-End | C#/.NET | MySQL | Java | Spring Boot",
+          "username": "isaacduartec",
+          "profile_url": "https://www.linkedin.com/in/isaacduartec?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAFRoT5IBC1kONChk5IN6uaRO13u-ZimJ-TU",
+          "profile_picture": "https://media.licdn.com/dms/image/v2/D4E03AQEI2qGJ8v9paQ/profile-displayphoto-shrink_800_800/B4EZcZFddNHIAg-/0/1748472551660?e=1759363200&v=beta&t=Dg5d14oXyAI0Z8DHZwDhDoN8rz2-2c3H8-3VZfj0I54"
+        },
+        "stats": {
+          "total_reactions": 17,
+          "like": 8,
+          "support": 0,
+          "love": 0,
+          "insight": 0,
+          "celebrate": 9,
+          "funny": 0,
+          "comments": 12,
+          "reposts": 0
+        }
+      },
+      {
+        "urn": "7266496404607361025",
+        "full_urn": "urn:li:activity:7266496404607361025",
+        "posted_at": {
+          "date": "2024-11-24 09:02:27",
+          "relative": "9 months ago • Visible to anyone on or off LinkedIn",
+          "timestamp": 1732467747833
+        },
+        "text": "💻 Explorando Web Scraping com .NET 🚀\n\nVocê já trabalhou com Web Scraping? No backend, essa prática é essencial para coletar dados diretamente da web e transformá-los em insights valiosos!\nAqui estão algumas dicas para começar com .NET:\n\n✅ Ferramentas:\nHttpClient: Requisições HTTP rápidas e eficientes.\nHTML Agility Pack: Navegação e manipulação do DOM.\nAngleSharp: Parsing de HTML avançado.\n\n✅ Dicas práticas:\n1️⃣ Respeite o robots.txt dos sites.\n2️⃣ Use delays para evitar sobrecarregar servidores.\n3️⃣ Agende tarefas com Quartz.NET para automações.\n\n💡 Case prático:\nRecentemente, implementei um projeto para coletar notícias usando scraping. Os dados foram transformados via HTML e mapeados em entidades do .NET, aplicando conceitos como CQRS, microservices e background jobs. 🚀\n\n👉 E você, já utilizou Web Scraping com .NET ou tem curiosidade? Compartilhe nos comentários!\n\n#DotNet #WebScraping #BackendDevelopment #DevCommunity #QuartzNET #CQRS",
+        "url": "https://www.linkedin.com/posts/isaacduartec_dotnet-webscraping-backenddevelopment-activity-7266496404607361025-_fNC?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAF482yQBQ-Z-91wuGIwTNW-7TSOwgmZjXjc",
+        "post_type": "regular",
+        "author": {
+          "first_name": "Isaac",
+          "last_name": "Duarte",
+          "headline": "Desenvolvedor Back-End | C#/.NET | MySQL | Java | Spring Boot",
+          "username": "isaacduartec",
+          "profile_url": "https://www.linkedin.com/in/isaacduartec?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAFRoT5IBC1kONChk5IN6uaRO13u-ZimJ-TU",
+          "profile_picture": "https://media.licdn.com/dms/image/v2/D4E03AQEI2qGJ8v9paQ/profile-displayphoto-shrink_800_800/B4EZcZFddNHIAg-/0/1748472551660?e=1759363200&v=beta&t=Dg5d14oXyAI0Z8DHZwDhDoN8rz2-2c3H8-3VZfj0I54"
+        },
+        "stats": {
+          "total_reactions": 12,
+          "like": 10,
+          "support": 0,
+          "love": 1,
+          "insight": 1,
+          "celebrate": 0,
+          "funny": 0,
+          "comments": 0,
+          "reposts": 0
+        },
+        "media": {
+          "type": "image",
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQHXyftQdMZgqQ/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1732467739873?e=1759363200&v=beta&t=8zz3--btMpKAEfMuf6qxe_Hr8Oq58xHJNOJwAPa_k9Q",
+          "images": [
+            {
+              "url": "https://media.licdn.com/dms/image/v2/D4E22AQHXyftQdMZgqQ/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1732467739873?e=1759363200&v=beta&t=8zz3--btMpKAEfMuf6qxe_Hr8Oq58xHJNOJwAPa_k9Q",
+              "width": 864,
+              "height": 864
+            }
+          ]
+        }
+      }
+    ],
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcyNjY0OTY0MDQ2MDczNjEwMjUtMTczMjQ2Nzc0Nzc5OA=="
+  }
+}

@@ -1,0 +1,15 @@
+{$SERVER_HOST} {
+    handle_path /* {
+        reverse_proxy http://api:8000 {
+            header_up Host {host}
+            header_up X-Real-IP {remote_host}
+            header_up X-Forwarded-For {remote_host}
+            header_up X-Forwarded-Proto {scheme}
+            transport http {
+                response_header_timeout 3600s
+                dial_timeout 3600s
+                read_timeout 3600s
+            }
+        }
+    }
+}
