@@ -11,19 +11,5 @@ services:
     volumes:
       - vuvuzela_mongodb_data:/data/db
 
-  ollama:
-    build:
-      context: ./docker/ollama
-      dockerfile: Dockerfile
-      args:
-        OLLAMA_LLM_MODEL: ${OLLAMA_LLM_MODEL}
-    tty: true
-    container_name: vuvuzela_ollama
-    ports:
-      - "11434:11434"
-    volumes:
-      - vuvuzela_ollama_data:/root/.ollama
-
 volumes:
   vuvuzela_mongodb_data:
-  vuvuzela_ollama_data:

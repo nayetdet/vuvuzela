@@ -1,39 +1,23 @@
-import re
 import textwrap
+from typing import Optional
+from xai_sdk.chat import user
+from xai_sdk.sync.chat import Chat
 from api.deps.llm_instance import LLMInstance
 from api.models.post import Post
 
 class LLMService:
     @classmethod
-    def query(cls, post: Post) -> str:
-        prompt: str = textwrap.dedent(
+    def query(cls, post: Post) -> Optional[str]:
+        user_prompt: str = textwrap.dedent(
             f"""
-            Você é um profissional do LinkedIn interagindo com conteúdo relevante da sua rede.  
-            Seu objetivo é escrever um comentário autêntico e engajador para o post abaixo.
-            
-            ### CONTEÚDO DO POST:
+            # Conteúdo do Post:
             {post.content}
             
-            ### CONTEÚDO DA IMAGEM DO POST:
+            # Conteúdo da imagem do Post:
             {post.media.content if post.media else "N/A"}
-            
-            ### INSTRUÇÕES:
-            - Crie um comentário autêntico, como se fosse um humano real vendo o post
-            - Seja natural, cordial e profissional
-            - Comente sobre aspectos específicos do conteúdo, não genéricos
-            - Mencione elementos relevantes das imagens se aplicável
-            - Mostre engajamento genuíno (concordância, pergunta relevante, compartilhamento de experiência)
-            - Mantenha entre 2-4 frases
-            - Use tom caloroso mas profissional
-            - Evite emojis excessivos (máximo 1 se muito apropriado)
-            - Não seja muito formal ou robótico
-
-            ### COMENTÁRIO FINAL:
             """
         ).strip()
 
-        return cls.__sanitize_text(LLMInstance.get_llm().complete(prompt).text)
-
-    @classmethod
-    def __sanitize_text(cls, content: str) -> str:
-        return re.sub(r"[^\x20-\x7EÀ-ÿ]+", "", " ".join(content.split()))
+        chat: Chat = LLMInstance.get_chat()
+        chat.append(user(user_prompt))
+        return chat.sample().content
