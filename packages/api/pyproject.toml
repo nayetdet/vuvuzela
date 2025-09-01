@@ -11,11 +11,11 @@ dependencies = [
     "apscheduler>=3.11.0",
     "easyocr>=1.7.2",
     "fastapi>=0.116.1",
+    "groq>=0.31.0",
     "mongoengine>=0.29.1",
     "python-dotenv>=1.1.1",
     "requests>=2.32.5",
     "uvicorn>=0.35.0",
-    "xai-sdk>=1.1.0",
 ]
 
 [project.scripts]
