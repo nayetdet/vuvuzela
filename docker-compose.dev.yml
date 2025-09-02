@@ -11,5 +11,15 @@ services:
     volumes:
       - vuvuzela_mongodb_data:/data/db
 
+  selenium:
+    image: selenium/standalone-chrome:latest
+    container_name: vuvuzela_selenium
+    ports:
+      - "4444:4444"
+    shm_size: 2g
+    environment:
+      SE_NODE_MAX_SESSIONS: 1
+      SE_NODE_OVERRIDE_MAX_SESSIONS: true
+
 volumes:
   vuvuzela_mongodb_data:

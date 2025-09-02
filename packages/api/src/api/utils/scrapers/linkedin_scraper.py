@@ -4,6 +4,11 @@ from typing import Dict, Any, List, Optional
 from api.utils.scrapers.base_scraper import BaseScraper
 
 class LinkedInScraper(BaseScraper):
+    """
+    API: https://rapidapi.com/karimgreek/api/linkedin-scraper-api-real-time-fast-affordable
+    Observação: Certifique-se de que a chave da API esteja válida e ativa para evitar falhas nas requisições.
+    """
+
     API_HOST: str = "linkedin-scraper-api-real-time-fast-affordable.p.rapidapi.com"
 
     def __init__(self, api_key: str) -> None:

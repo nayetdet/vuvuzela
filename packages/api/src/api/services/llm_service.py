@@ -47,8 +47,8 @@ class LLMService:
             ]
         )
 
-        return cls.__sanitize_text(chat.choices[0].message.content)
+        return cls.__sanitize_content(chat.choices[0].message.content)
 
     @classmethod
-    def __sanitize_text(cls, content: str) -> str:
-        return re.sub(r"[^\x20-\x7EÀ-ÿ]+", "", " ".join(content.split())).strip('"').strip("'")
+    def __sanitize_content(cls, content: str) -> str:
+        return re.sub(r"[^\x20-\x7EÀ-ÿ]+", "", " ".join(content.split())).strip("'").strip('"')

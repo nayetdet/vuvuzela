@@ -32,6 +32,17 @@ services:
       - vuvuzela_mongodb_data:/data/db
     restart: unless-stopped
 
+  selenium:
+    image: selenium/standalone-chrome:latest
+    container_name: vuvuzela_selenium
+    ports:
+      - "4444:4444"
+    shm_size: 2g
+    environment:
+      SE_NODE_MAX_SESSIONS: 1
+      SE_NODE_OVERRIDE_MAX_SESSIONS: true
+    restart: unless-stopped
+
   caddy:
     image: caddy:latest
     container_name: vuvuzela_caddy

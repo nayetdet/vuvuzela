@@ -8,5 +8,5 @@ class ScraperInstance:
     @classmethod
     def get_linkedin_scraper(cls) -> LinkedInScraper:
         if cls.__linkedin_scraper is None:
-            cls.__linkedin_scraper = LinkedInScraper(Config.API_LINKEDIN_RAPIDAPI_KEY)
+            cls.__linkedin_scraper = LinkedInScraper(Config.API_RAPIDAPI_LINKEDIN_API_KEY)
         return cls.__linkedin_scraper

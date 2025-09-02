@@ -1,15 +1,20 @@
 from typing import List, Optional
 from api.models.post import Post
 from api.models.profile import Profile
+from api.schemas.query.profile_query_schema import ProfileQuerySchema
 
 class ProfileRepository:
+    @staticmethod
+    def search(query: ProfileQuerySchema) -> List[Profile]:
+        return list(Profile.objects.filter(**query.get_filters()).order_by(query.get_order_by()).skip(query.get_skip()).limit(query.size))
+
     @classmethod
     def get_all(cls) -> List[Profile]:
         return list(Profile.objects)
 
     @classmethod
     def get_by_username(cls, username: str) -> Optional[Profile]:
-        return Profile.objects.get(username__iexact=username)
+        return Profile.objects(username__iexact=username).first()
 
     @classmethod
     def create(cls, profile: Profile) -> Profile:
@@ -27,3 +32,7 @@ class ProfileRepository:
     @classmethod
     def delete_by_username(cls, username: str) -> int:
         return cls.get_by_username(username).delete()
+
+    @classmethod
+    def count(cls) -> int:
+        return Profile.objects.count()

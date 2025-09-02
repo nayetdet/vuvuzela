@@ -6,12 +6,27 @@ from api.mappers.profile_mapper import ProfileMapper
 from api.models.profile import Profile
 from api.repositories.post_repository import PostRepository
 from api.repositories.profile_repository import ProfileRepository
+from api.schemas.query.base_query_schema import PageSchema, PageableSchema
+from api.schemas.query.profile_query_schema import ProfileQuerySchema
 from api.schemas.request.profile_request_schema import ProfileRequestSchema
 from api.schemas.response.profile_response_schema import ProfileResponseSchema
 from api.utils.parsers.linkedin_parser import LinkedInParser
 from api.utils.scrapers.linkedin_scraper import LinkedInScraper
 
 class ProfileService:
+    @classmethod
+    def search(cls, query: ProfileQuerySchema) -> PageSchema[ProfileResponseSchema]:
+        content: List[Profile] = ProfileRepository.search(query)
+        total_elements: int = ProfileRepository.count()
+        return PageSchema[ProfileResponseSchema](
+            content=[ProfileMapper.to_response_schema(x) for x in content],
+            pageable=PageableSchema(
+                page_number=query.page,
+                page_size=query.size,
+                total_elements=total_elements
+            )
+        )
+
     @classmethod
     def get_by_username(cls, username: str) -> ProfileResponseSchema:
         profile: Optional[Profile] = ProfileRepository.get_by_username(username)
