@@ -1,4 +1,24 @@
 services:
+  api:
+    build:
+      context: .
+      dockerfile:  docker/uv/Dockerfile
+    container_name: vuvuzela_api
+    depends_on:
+      mongodb:
+        condition: service_started
+    ports:
+      - "8080:8080"
+    environment:
+      API_LINKEDIN_RAPIDAPI_KEY: ${API_LINKEDIN_RAPIDAPI_KEY}
+      API_GROQ_API_KEY: ${API_GROQ_API_KEY}
+      API_GROQ_MODEL: ${API_GROQ_MODEL}
+      MONGODB_DATABASE: ${MONGODB_DATABASE}
+      MONGODB_HOST: mongodb
+      MONGODB_USERNAME: ${MONGODB_USERNAME}
+      MONGODB_PASSWORD: ${MONGODB_PASSWORD}
+    restart: unless-stopped
+
   mongodb:
     image: mongo:latest
     container_name: vuvuzela_mongodb
@@ -10,6 +30,24 @@ services:
       MONGO_INITDB_ROOT_PASSWORD: ${MONGODB_PASSWORD}
     volumes:
       - vuvuzela_mongodb_data:/data/db
+    restart: unless-stopped
+
+  caddy:
+    image: caddy:latest
+    container_name: vuvuzela_caddy
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./docker/caddy/Caddyfile:/etc/caddy/Caddyfile
+      - vuvuzela_caddy_data:/data
+      - vuvuzela_caddy_config_data:/config
+    environment:
+      SERVER_HOST: ${SERVER_HOST}
+      ACME_AGREE: true
+    restart: unless-stopped
 
 volumes:
   vuvuzela_mongodb_data:
+  vuvuzela_caddy_data:
+  vuvuzela_caddy_config_data:
