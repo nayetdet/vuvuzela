@@ -21,4 +21,5 @@ RUN --mount=type=cache,target=/root/.cache/uv \
 FROM python:3.13-slim-bookworm
 COPY --from=builder --chown=app:app /app /app
 ENV PATH="/app/.venv/bin:$PATH"
-CMD []
+EXPOSE 8000
+CMD ["uvicorn", "app.packages.api.src.api.main:app", "--host", "0.0.0.0", "--port", "8000"]
